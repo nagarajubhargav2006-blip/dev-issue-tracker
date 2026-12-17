@@ -377,9 +377,6 @@ The following features can be added in future versions:
 - Production deployment using cloud hosting.
 - Team collaboration features.
 
-## GitHub Repository
-
-**Repository:** https://github.com/nagarajubhargav2006-blip/dev-issue-tracker
 
 ## Conclusion
 
