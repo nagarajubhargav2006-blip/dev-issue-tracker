@@ -1,44 +1,27 @@
 # DevIssue Tracker
 
-A full-stack MERN issue and bug tracker built with MongoDB Atlas, Express, React (Vite), and Node.js.
+A full-stack MERN issue and bug tracker built with MongoDB Atlas (`Cluster0`), Express.js, React (Vite), and Node.js. It gives developers a structured place to create, search, filter, update, and discuss issues with statuses, priorities, assignees, tags, status summaries, and comments.
 
-## Tech Stack
+## Features and Functionality
+- **Full Issue CRUD:** Create, read, update, and delete issues with `title`, `description`, `status`, `priority`, `assignee`, and `tags`.
+- **Search and Filtering:** Filter issues by status (`Open`, `In Progress`, `Resolved`) or priority (`Low`, `Medium`, `High`), and search across titles, descriptions, assignees, and tags.
+- **Status Summary:** View live counts of issues grouped by status.
+- **Issue Comments:** Add comments (`author`, `text`) to individual issues persisted in MongoDB Atlas.
+- **Validation and Error Handling:** Validate required fields and handle API, database, and UI errors cleanly.
+
+## Technologies Used
 - **Database:** MongoDB Atlas (`Cluster0`) with Mongoose
-- **Backend:** Node.js + Express (`http://localhost:5001`)
-- **Frontend:** React + Vite (`http://localhost:5173`)
+- **Backend:** Node.js and Express.js (`http://localhost:5001`)
+- **Frontend:** React.js with Vite (`http://localhost:5173`)
+- **AI Development Tool:** Code0 VS Code Extension
 
-## Environment Variables
+## Application Architecture
+- **`backend/`:** Express.js server exposing REST endpoints under `/api/issues`, Mongoose `Issue` model, controllers, routes, and error-handling middleware connected to MongoDB Atlas (`Cluster0`).
+- **`frontend/`:** React + Vite single-page UI configured via `VITE_API_URL` that fetches issue lists and status summaries, handles create, edit, delete, search, filter, and comment workflows, and reflects backend updates.
 
-### `backend/.env`
-Configure your MongoDB Atlas connection string, server port, and allowed frontend origin (see `backend/.env.example`):
-- `PORT=5001`
-- `MONGO_URI=your_mongodb_atlas_connection_string`
-- `CLIENT_URL=http://localhost:5173`
+## Setup and Installation Instructions
 
-### `frontend/.env`
-- `VITE_API_URL=http://localhost:5001`
-
-## Running Locally
-
-1. **Start the backend** (from `backend/`):
-   ```bash
-   npm install
-   node src/server.js
-   ```
-
-2. **Start the frontend** (from `frontend/`):
-   ```bash
-   npm install
-   npm run dev
-   ```
-
-3. Open `http://localhost:5173` in your browser.
-
-## API Endpoints
-- `GET /api/issues` — List issues
-- `POST /api/issues` — Create an issue (`title`, `description`, `status`, `priority`, `assignee`, `tags`)
-- `GET /api/issues/:id` — Get a single issue
-- `PUT` / `PATCH /api/issues/:id` — Update an issue
-- `DELETE /api/issues/:id` — Delete an issue
-- `POST /api/issues/:id/comments` — Add a comment (`author`, `text`)
-- `GET /api/issues/summary/status` — Get issue counts by status
+### 1. Clone the repository
+```bash
+git clone [https://github.com/nagarajubhargav2006-blip/dev-issue-tracker.git](https://github.com/nagarajubhargav2006-blip/dev-issue-tracker.git)
+cd dev-issue-tracker
