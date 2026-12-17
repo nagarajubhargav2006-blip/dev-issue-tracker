@@ -1,6 +1,6 @@
 # DevIssue Tracker
 
-<<<<<<< HEAD
+
 A full-stack MERN issue and bug tracker built with MongoDB Atlas (`Cluster0`), Express.js, React (Vite), and Node.js. It gives developers a structured place to create, search, filter, update, and discuss issues with statuses, priorities, assignees, tags, status summaries, and comments.
 
 ## Features and Functionality
